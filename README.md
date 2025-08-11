@@ -1,0 +1,1 @@
+# TCOAAL Entity casing analysis

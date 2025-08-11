@@ -1,0 +1,19 @@
+<!doctype html><html><head><meta charset='utf-8'>
+<title>Entity Casing Translator</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link href="style.css" rel="stylesheet">
+</head><body><div class='container'>
+<div class="controls"><button id="goback" onclick="location.href='index.html'">Go back</button></div>
+<h1>Entity Casing Translator</h1>
+<p class='note'>Enter text below to convert it into the <em>Entity</em> casing style. Choose <strong>Deterministic</strong> for deterministic output (most-likely variant in each context), <strong>Probabilistic</strong> for random output (use <em>Seed</em> for reproducibility, the probability of the output is based on the probablity of casing for a given word). </p>
+<textarea id='inputText' placeholder='Type or paste your text here...'></textarea>
+<div id='output'></div></br>
+<div class="controls">
+  <div><label for="mode">Mode:</label> <select id="mode"><option value="argmax">Deterministic</option><option value="sample">Probabilistic</option></select></div>
+  <div><label for="seed">Seed:</label> <input id="seed" type="number" value="0" step="1" min="0" disabled></div>
+ <!-- <div><label for="prevWeight">prevWeight:</label> <input id="prevWeight" type="number" value="1.0" step="0.1"></div>-->
+ <!--  <div><label for="nextWeight">nextWeight:</label> <input id="nextWeight" type="number" value="1.0" step="0.1"></div>-->
+</div>
+<script src='lexicon.js.min'></script>
+<script src='to_casing.js'></script>
+</div></body></html>

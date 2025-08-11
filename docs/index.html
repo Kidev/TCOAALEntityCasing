@@ -1,0 +1,29 @@
+<!doctype html><html><head><meta charset='utf-8'>
+<title>The Entity casing analysis</title>
+<link href="style.css" rel="stylesheet">
+
+<style>
+body { font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Arial, sans-serif; margin: 22px; line-height: 1.5; }
+h1 { margin-bottom: 0.3em; }
+h2 { margin: 1.6em 0 0.6em 0; }
+img { max-width: 100%; height: auto; border: 1px solid #eee; }
+section { margin-bottom: 24px; }
+ul.links { line-height: 1.5; }
+</style>
+</head><body>
+<h1>The Entity casing analysis</h1>
+<p class="note">What are the rules behind the weird casing of the sentences from The Entity?</br>See the 'Interactive Translator' to turn your sentences into the special casing format</br>See the 'Word Variants' for all the casings probability used by The Entity in the game</p>
+
+<div class="controls">
+            <div>
+                <button id="interactiveTranslator" onclick="location.href='translator.html'">
+                    Interactive Translator
+                </button>
+               <button id="wordVariants" onclick="location.href='word_variants_report.html'">
+                   Word Variants
+               </button>
+            </div>
+        </div>
+<section><h2>Per-letter Uppercase probability</h2><p class='note'>For each letter a–z, fraction of occurrences that were uppercase.</p><img src='letters_p_upper.png' alt='letters p_upper'></section>
+<section><h2>Uppercase probability by Position in word</h2><p class='note'>Probability that a letter at position <em>k</em> in a word is uppercase; far-right bin groups long words.</p><img src='position_heatmap.png' alt='position heatmap'></section>
+</body></html>
